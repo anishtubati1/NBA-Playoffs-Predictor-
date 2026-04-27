@@ -1,0 +1,1 @@
+This project builds a machine learning model to predict NBA playoff outcomes based on historical team performance and game data. It focuses on identifying key factors that influence playoff success and using them to generate predictions.
